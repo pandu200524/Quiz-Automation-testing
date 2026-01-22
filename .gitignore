@@ -37,3 +37,16 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+# Maven
+target/
+
+# Test outputs
+test-results/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Logs
+*.log
