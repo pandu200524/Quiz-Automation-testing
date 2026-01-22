@@ -1,0 +1,324 @@
+Jan 22, 2026 11:19:52 PM QuizApplicationTest main
+INFO: === Quiz Application Automation Test Started ===
+Jan 22, 2026 11:19:52 PM QuizApplicationTest testLandingPage
+INFO: Test 1: Verifying Landing Page
+Jan 22, 2026 11:19:55 PM QuizApplicationTest testLandingPage
+INFO: Current URL: http://127.0.0.1:5500/quiz-application/index.html
+Jan 22, 2026 11:19:55 PM QuizApplicationTest testLandingPage
+INFO: Page Title: Dynamic Quiz Application
+Jan 22, 2026 11:19:55 PM QuizApplicationTest testLandingPage
+INFO: Header text verified: Dynamic Quiz Application
+Jan 22, 2026 11:19:55 PM QuizApplicationTest testLandingPage
+INFO: Category dropdown found
+Jan 22, 2026 11:19:55 PM QuizApplicationTest testLandingPage
+INFO: Difficulty dropdown found
+Jan 22, 2026 11:19:55 PM QuizApplicationTest testLandingPage
+INFO: Start Quiz button found: Start Quiz
+Jan 22, 2026 11:19:55 PM QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: 01-landing-page.png
+Jan 22, 2026 11:19:55 PM QuizApplicationTest testLandingPage
+INFO: Test 1: Landing Page Verified Successfully ✓
+Jan 22, 2026 11:19:55 PM QuizApplicationTest testStartQuiz
+INFO: Test 2: Starting Quiz
+Jan 22, 2026 11:19:55 PM QuizApplicationTest testStartQuiz
+INFO: Selected Category: General Knowledge
+Jan 22, 2026 11:19:56 PM QuizApplicationTest testStartQuiz
+INFO: Selected Difficulty: Easy
+Jan 22, 2026 11:19:57 PM QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: 02-quiz-setup.png
+Jan 22, 2026 11:19:57 PM QuizApplicationTest testStartQuiz
+INFO: Clicked Start Quiz button
+Jan 22, 2026 11:19:59 PM QuizApplicationTest testStartQuiz
+INFO: Quiz screen displayed successfully
+Jan 22, 2026 11:19:59 PM QuizApplicationTest testStartQuiz
+INFO: First Question displayed: What is the capital of France?
+Jan 22, 2026 11:19:59 PM QuizApplicationTest testStartQuiz
+INFO: Timer started: 28 seconds
+Jan 22, 2026 11:19:59 PM QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: 03-first-question.png
+Jan 22, 2026 11:19:59 PM QuizApplicationTest testStartQuiz
+INFO: Test 2: Quiz Started Successfully ✓
+Jan 22, 2026 11:19:59 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Test 3: Testing Question Navigation and Answer Selection
+Jan 22, 2026 11:19:59 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: --- Question 1 ---
+Jan 22, 2026 11:19:59 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Question Number: Question 1 of 10
+Jan 22, 2026 11:19:59 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Question: What is the capital of France?
+Jan 22, 2026 11:19:59 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Number of options: 4
+Jan 22, 2026 11:19:59 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 1: London
+Jan 22, 2026 11:19:59 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 2: Berlin
+Jan 22, 2026 11:19:59 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 3: Paris
+Jan 22, 2026 11:19:59 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 4: Madrid
+Jan 22, 2026 11:20:00 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Selected Answer (Option 3): Paris
+Jan 22, 2026 11:20:01 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Answer selection verified - option highlighted
+Jan 22, 2026 11:20:02 PM QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: 04-question-01-answered.png
+Jan 22, 2026 11:20:02 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Clicked Next button
+Jan 22, 2026 11:20:03 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: --- Question 2 ---
+Jan 22, 2026 11:20:03 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Question Number: Question 2 of 10
+Jan 22, 2026 11:20:03 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Question: How many continents are there?
+Jan 22, 2026 11:20:03 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Number of options: 4
+Jan 22, 2026 11:20:03 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 1: 5
+Jan 22, 2026 11:20:03 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 2: 6
+Jan 22, 2026 11:20:03 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 3: 7
+Jan 22, 2026 11:20:04 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 4: 8
+Jan 22, 2026 11:20:05 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Selected Answer (Option 2): 6
+Jan 22, 2026 11:20:06 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Answer selection verified - option highlighted
+Jan 22, 2026 11:20:06 PM QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: 04-question-02-answered.png
+Jan 22, 2026 11:20:06 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Clicked Next button
+Jan 22, 2026 11:20:07 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: --- Question 3 ---
+Jan 22, 2026 11:20:08 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Question Number: Question 3 of 10
+Jan 22, 2026 11:20:08 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Question: What color is the sky on a clear day?
+Jan 22, 2026 11:20:08 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Number of options: 4
+Jan 22, 2026 11:20:08 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 1: Green
+Jan 22, 2026 11:20:08 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 2: Blue
+Jan 22, 2026 11:20:08 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 3: Red
+Jan 22, 2026 11:20:08 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 4: Yellow
+Jan 22, 2026 11:20:09 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Selected Answer (Option 4): Yellow
+Jan 22, 2026 11:20:10 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Answer selection verified - option highlighted
+Jan 22, 2026 11:20:10 PM QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: 04-question-03-answered.png
+Jan 22, 2026 11:20:10 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Clicked Next button
+Jan 22, 2026 11:20:12 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: --- Question 4 ---
+Jan 22, 2026 11:20:12 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Question Number: Question 4 of 10
+Jan 22, 2026 11:20:12 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Question: How many days are in a week?
+Jan 22, 2026 11:20:12 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Number of options: 4
+Jan 22, 2026 11:20:12 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 1: 5
+Jan 22, 2026 11:20:12 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 2: 6
+Jan 22, 2026 11:20:12 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 3: 7
+Jan 22, 2026 11:20:12 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 4: 8
+Jan 22, 2026 11:20:13 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Selected Answer (Option 1): 5
+Jan 22, 2026 11:20:14 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Answer selection verified - option highlighted
+Jan 22, 2026 11:20:14 PM QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: 04-question-04-answered.png
+Jan 22, 2026 11:20:14 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Clicked Next button
+Jan 22, 2026 11:20:16 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: --- Question 5 ---
+Jan 22, 2026 11:20:16 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Question Number: Question 5 of 10
+Jan 22, 2026 11:20:16 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Question: What is 2 + 2?
+Jan 22, 2026 11:20:16 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Number of options: 4
+Jan 22, 2026 11:20:16 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 1: 3
+Jan 22, 2026 11:20:16 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 2: 4
+Jan 22, 2026 11:20:16 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 3: 5
+Jan 22, 2026 11:20:16 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 4: 6
+Jan 22, 2026 11:20:17 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Selected Answer (Option 2): 4
+Jan 22, 2026 11:20:18 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Answer selection verified - option highlighted
+Jan 22, 2026 11:20:18 PM QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: 04-question-05-answered.png
+Jan 22, 2026 11:20:19 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Clicked Next button
+Jan 22, 2026 11:20:20 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: --- Question 6 ---
+Jan 22, 2026 11:20:20 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Question Number: Question 6 of 10
+Jan 22, 2026 11:20:20 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Question: Which planet do we live on?
+Jan 22, 2026 11:20:20 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Number of options: 4
+Jan 22, 2026 11:20:20 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 1: Mars
+Jan 22, 2026 11:20:20 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 2: Venus
+Jan 22, 2026 11:20:20 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 3: Earth
+Jan 22, 2026 11:20:20 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 4: Jupiter
+Jan 22, 2026 11:20:21 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Selected Answer (Option 3): Earth
+Jan 22, 2026 11:20:22 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Answer selection verified - option highlighted
+Jan 22, 2026 11:20:23 PM QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: 04-question-06-answered.png
+Jan 22, 2026 11:20:23 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Clicked Next button
+Jan 22, 2026 11:20:24 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: --- Question 7 ---
+Jan 22, 2026 11:20:24 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Question Number: Question 7 of 10
+Jan 22, 2026 11:20:24 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Question: How many months are in a year?
+Jan 22, 2026 11:20:24 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Number of options: 4
+Jan 22, 2026 11:20:24 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 1: 10
+Jan 22, 2026 11:20:24 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 2: 11
+Jan 22, 2026 11:20:25 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 3: 12
+Jan 22, 2026 11:20:25 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 4: 13
+Jan 22, 2026 11:20:26 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Selected Answer (Option 4): 13
+Jan 22, 2026 11:20:27 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Answer selection verified - option highlighted
+Jan 22, 2026 11:20:27 PM QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: 04-question-07-answered.png
+Jan 22, 2026 11:20:27 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Clicked Next button
+Jan 22, 2026 11:20:29 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: --- Question 8 ---
+Jan 22, 2026 11:20:29 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Question Number: Question 8 of 10
+Jan 22, 2026 11:20:29 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Question: What is the opposite of hot?
+Jan 22, 2026 11:20:29 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Number of options: 4
+Jan 22, 2026 11:20:29 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 1: Warm
+Jan 22, 2026 11:20:29 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 2: Cool
+Jan 22, 2026 11:20:29 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 3: Cold
+Jan 22, 2026 11:20:29 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 4: Freezing
+Jan 22, 2026 11:20:30 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Selected Answer (Option 2): Cool
+Jan 22, 2026 11:20:31 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Answer selection verified - option highlighted
+Jan 22, 2026 11:20:31 PM QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: 04-question-08-answered.png
+Jan 22, 2026 11:20:31 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Clicked Next button
+Jan 22, 2026 11:20:33 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: --- Question 9 ---
+Jan 22, 2026 11:20:33 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Question Number: Question 9 of 10
+Jan 22, 2026 11:20:33 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Question: How many legs does a spider have?
+Jan 22, 2026 11:20:33 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Number of options: 4
+Jan 22, 2026 11:20:33 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 1: 6
+Jan 22, 2026 11:20:33 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 2: 8
+Jan 22, 2026 11:20:33 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 3: 10
+Jan 22, 2026 11:20:33 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 4: 12
+Jan 22, 2026 11:20:34 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Selected Answer (Option 1): 6
+Jan 22, 2026 11:20:35 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Answer selection verified - option highlighted
+Jan 22, 2026 11:20:35 PM QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: 04-question-09-answered.png
+Jan 22, 2026 11:20:35 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Clicked Next button
+Jan 22, 2026 11:20:37 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: --- Question 10 ---
+Jan 22, 2026 11:20:37 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Question Number: Question 10 of 10
+Jan 22, 2026 11:20:37 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Question: What is the largest ocean?
+Jan 22, 2026 11:20:37 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Number of options: 4
+Jan 22, 2026 11:20:37 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 1: Atlantic
+Jan 22, 2026 11:20:37 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 2: Indian
+Jan 22, 2026 11:20:37 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 3: Arctic
+Jan 22, 2026 11:20:37 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 4: Pacific
+Jan 22, 2026 11:20:38 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Selected Answer (Option 3): Arctic
+Jan 22, 2026 11:20:39 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Answer selection verified - option highlighted
+Jan 22, 2026 11:20:39 PM QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: 04-question-10-answered.png
+Jan 22, 2026 11:20:39 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Test 3: All Questions Answered Successfully ✓
+Jan 22, 2026 11:20:39 PM QuizApplicationTest testSubmitQuiz
+INFO: Test 4: Submitting Quiz
+Jan 22, 2026 11:20:40 PM QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: 05-before-submit.png
+Jan 22, 2026 11:20:40 PM QuizApplicationTest testSubmitQuiz
+INFO: Clicked Submit Quiz button
+Jan 22, 2026 11:20:43 PM QuizApplicationTest testSubmitQuiz
+INFO: Results screen displayed successfully
+Jan 22, 2026 11:20:43 PM QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: 06-results-displayed.png
+Jan 22, 2026 11:20:43 PM QuizApplicationTest testSubmitQuiz
+INFO: Test 4: Quiz Submitted Successfully ✓
+Jan 22, 2026 11:20:43 PM QuizApplicationTest testResultsPage
+INFO: Test 5: Verifying Results Page
+Jan 22, 2026 11:20:45 PM QuizApplicationTest testResultsPage
+INFO: Score Percentage: 30%
+Jan 22, 2026 11:20:45 PM QuizApplicationTest testResultsPage
+INFO: Score Description: You scored 3 out of 10
+Jan 22, 2026 11:20:45 PM QuizApplicationTest testResultsPage
+INFO: Correct Answers: 3
+Jan 22, 2026 11:20:45 PM QuizApplicationTest testResultsPage
+INFO: Incorrect Answers: 7
+Jan 22, 2026 11:20:45 PM QuizApplicationTest testResultsPage
+INFO: Total Time: 31s
+Jan 22, 2026 11:20:45 PM QuizApplicationTest testResultsPage
+INFO: Average Time per Question: 3s
+Jan 22, 2026 11:20:46 PM QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: 07-results-stats.png
+Jan 22, 2026 11:20:47 PM QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: 08-time-chart.png
+Jan 22, 2026 11:20:48 PM QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: 09-answer-review.png
+Jan 22, 2026 11:20:48 PM QuizApplicationTest testResultsPage
+INFO: Number of review items: 10
+Jan 22, 2026 11:20:48 PM QuizApplicationTest testResultsPage
+INFO: Test 5: Results Page Verified Successfully ✓
+Jan 22, 2026 11:20:48 PM QuizApplicationTest main
+INFO: === All Tests Completed Successfully ===
+Jan 22, 2026 11:20:48 PM QuizApplicationTest generateTestReport
+INFO: Test report generated: test-results/test-report-20260122-232048.html
+Jan 22, 2026 11:20:49 PM QuizApplicationTest main
+INFO: Browser closed successfully

@@ -1,0 +1,76 @@
+Jan 22, 2026 11:13:06 PM QuizApplicationTest main
+INFO: === Quiz Application Automation Test Started ===
+Jan 22, 2026 11:13:06 PM QuizApplicationTest testLandingPage
+INFO: Test 1: Verifying Landing Page
+Jan 22, 2026 11:13:08 PM QuizApplicationTest testLandingPage
+INFO: Current URL: http://127.0.0.1:5500/quiz-application/index.html
+Jan 22, 2026 11:13:08 PM QuizApplicationTest testLandingPage
+INFO: Page Title: Dynamic Quiz Application
+Jan 22, 2026 11:13:08 PM QuizApplicationTest testLandingPage
+INFO: Header text verified: Dynamic Quiz Application
+Jan 22, 2026 11:13:08 PM QuizApplicationTest testLandingPage
+INFO: Category dropdown found
+Jan 22, 2026 11:13:08 PM QuizApplicationTest testLandingPage
+INFO: Difficulty dropdown found
+Jan 22, 2026 11:13:08 PM QuizApplicationTest testLandingPage
+INFO: Start Quiz button found: Start Quiz
+Jan 22, 2026 11:13:08 PM QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: 01-landing-page.png
+Jan 22, 2026 11:13:08 PM QuizApplicationTest testLandingPage
+INFO: Test 1: Landing Page Verified Successfully ✓
+Jan 22, 2026 11:13:08 PM QuizApplicationTest testStartQuiz
+INFO: Test 2: Starting Quiz
+Jan 22, 2026 11:13:08 PM QuizApplicationTest testStartQuiz
+INFO: Selected Category: General Knowledge
+Jan 22, 2026 11:13:09 PM QuizApplicationTest testStartQuiz
+INFO: Selected Difficulty: Easy
+Jan 22, 2026 11:13:10 PM QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: 02-quiz-setup.png
+Jan 22, 2026 11:13:10 PM QuizApplicationTest testStartQuiz
+INFO: Clicked Start Quiz button
+Jan 22, 2026 11:13:12 PM QuizApplicationTest testStartQuiz
+INFO: Quiz screen displayed successfully
+Jan 22, 2026 11:13:12 PM QuizApplicationTest testStartQuiz
+INFO: First Question displayed: What is the capital of France?
+Jan 22, 2026 11:13:12 PM QuizApplicationTest testStartQuiz
+INFO: Timer started: 28 seconds
+Jan 22, 2026 11:13:12 PM QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: 03-first-question.png
+Jan 22, 2026 11:13:12 PM QuizApplicationTest testStartQuiz
+INFO: Test 2: Quiz Started Successfully ✓
+Jan 22, 2026 11:13:12 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Test 3: Testing Question Navigation and Answer Selection
+Jan 22, 2026 11:13:12 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: --- Question 1 ---
+Jan 22, 2026 11:13:12 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Question Number: Question 1 of 10
+Jan 22, 2026 11:13:12 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Question: What is the capital of France?
+Jan 22, 2026 11:13:12 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Number of options: 4
+Jan 22, 2026 11:13:12 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 1: London
+Jan 22, 2026 11:13:12 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 2: Berlin
+Jan 22, 2026 11:13:12 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 3: Paris
+Jan 22, 2026 11:13:12 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Option 4: Madrid
+Jan 22, 2026 11:13:14 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Selected Answer (Option 3): Paris
+Jan 22, 2026 11:13:15 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Answer selection verified - option highlighted
+Jan 22, 2026 11:13:15 PM QuizApplicationTest takeScreenshot
+INFO: Screenshot saved: 04-question-01-answered.png
+Jan 22, 2026 11:13:15 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: Clicked Next button
+Jan 22, 2026 11:13:17 PM QuizApplicationTest testQuestionNavigationAndAnswers
+INFO: --- Question 2 ---
+Jan 22, 2026 11:13:17 PM QuizApplicationTest main
+SEVERE: Test Failed: Unable to find element with locator By.id: questionNumber
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.16.1', revision: '9b4c83354e'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.17'
+Driver info: driver.version: RemoteWebDriver
+Jan 22, 2026 11:13:17 PM QuizApplicationTest main
+INFO: Browser closed successfully

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Quiz Application</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+    <!-- Quiz Setup Screen -->
+    <div id="setupScreen" class="screen active">
+        <div class="quiz-header">
+            <h1>Dynamic Quiz Application</h1>
+            <p>Test your knowledge with our interactive quiz!</p>
+        </div>
+
+        <div class="setup-form">
+            <div class="form-group">
+                <label for="category">Select Category:</label>
+                <select id="category" class="form-control">
+                    <option value="general">General Knowledge</option>
+                    <option value="science">Science</option>
+                    <option value="history">History</option>
+                    <option value="technology">Technology</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="difficulty">Select Difficulty:</label>
+                <select id="difficulty" class="form-control">
+                    <option value="easy">Easy</option>
+                    <option value="medium">Medium</option>
+                    <option value="hard">Hard</option>
+                </select>
+            </div>
+
+            <button id="startQuiz" class="btn btn-primary">Start Quiz</button>
+        </div>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div id="quizScreen" class="screen">
+        <div class="quiz-header">
+            <div class="quiz-info">
+                <span id="questionNumber">Question 1 of 10</span>
+                <span id="categoryDisplay"></span>
+                <span id="difficultyDisplay"></span>
+            </div>
+            <div class="timer-container">
+                <span class="timer-label">Time Remaining:</span>
+                <span id="timer" class="timer">30</span>
+                <span class="timer-label">seconds</span>
+            </div>
+        </div>
+
+        <div class="progress-bar">
+            <div id="progressFill" class="progress-fill"></div>
+        </div>
+
+        <div class="question-container">
+            <h2 id="questionText"></h2>
+            <div id="optionsContainer" class="options-container"></div>
+        </div>
+
+        <div class="navigation">
+            <button id="prevBtn" class="btn btn-secondary" disabled>Previous</button>
+            <button id="nextBtn" class="btn btn-primary">Next Question</button>
+            <button id="submitQuiz" class="btn btn-success" style="display: none;">Submit Quiz</button>
+        </div>
+    </div>
+
+    <!-- Results Screen -->
+    <div id="resultsScreen" class="screen">
+        <div class="results-header">
+            <h1>Quiz Results</h1>
+            <div class="score-display">
+                <div class="score-circle">
+                    <span id="scorePercentage">0%</span>
+                </div>
+                <p id="scoreText"></p>
+            </div>
+        </div>
+
+        <div class="results-stats">
+            <div class="stat-card">
+                <h3>Correct Answers</h3>
+                <p id="correctCount">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>Incorrect Answers</h3>
+                <p id="incorrectCount">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>Total Time</h3>
+                <p id="totalTime">0s</p>
+            </div>
+            <div class="stat-card">
+                <h3>Avg Time/Question</h3>
+                <p id="avgTime">0s</p>
+            </div>
+        </div>
+
+        <div class="chart-container">
+            <h3>Time Spent Per Question</h3>
+            <canvas id="timeChart"></canvas>
+        </div>
+
+        <div class="answers-review">
+            <h3>Answer Review</h3>
+            <div id="reviewContainer"></div>
+        </div>
+
+        <button id="restartQuiz" class="btn btn-primary">Take Another Quiz</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
